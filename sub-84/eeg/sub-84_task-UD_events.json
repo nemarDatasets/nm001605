@@ -1,0 +1,19 @@
+{
+  "Description": "Within-trial timing shared by S-UD and UD; each trial lasts 14 seconds.",
+  "onset": {
+    "Description": "Time in seconds relative to recording start, expanded from the upstream 14-second trial timing template.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Stage duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial stage.",
+    "Levels": {
+      "rest": "Visual fixation and rest.",
+      "task": "Motor attempt, including the initial 1.5-second visual cue.",
+      "relaxation": "Relaxation after the task."
+    }
+  }
+}

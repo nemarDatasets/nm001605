@@ -1,0 +1,17 @@
+{
+  "Name": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.35264317.v4",
+      "URL": "https://doi.org/10.6084/m9.figshare.35264317.v4"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.35264317.v4"
+  ],
+  "Version": "1.0.0"
+}

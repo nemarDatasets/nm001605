@@ -1,0 +1,17 @@
+{
+  "TaskName": "SUD",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 560.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "n/a"
+}
