@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.35264317.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001605",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001605",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.94 GB (179 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Continuous 32-channel scalp EEG recordings from 89 participants (61 healthy controls and 28 with spinal cord injury) performing motor attempts of urination and defecation. Each participant completed two tasks: attempted natural urination/defecation (UD) and pelvic-floor contraction to suppress urination/defecation (SUD). Each recording has 40 consecutive 14-second trials. The recordings were converted from the original MATLAB arrays to BrainVision format with no further processing.",
+  "methods_description": "EEG was recorded at 500 Hz from 32 channels, with 280000 samples per recording (560 s). Each recording contains 40 trials of 14 s: 5 s rest, 5 s motor attempt including the visual cue, and 4 s relaxation. Event timings are protocol-derived rather than measured from hardware triggers. Conversion to BrainVision applied no filtering, rereferencing, resampling or epoching.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Spinal Cord Injuries",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Urination",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Defecation",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "motor attempt"
+    },
+    {
+      "term": "pelvic floor"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    }
+  ],
+  "source_hash": "b794c3a9b082e2989c994772cdb8fccad65b164f13b558b0cdbbc15aea4f8392"
+}
