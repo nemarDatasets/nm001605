@@ -1,2 +1,5 @@
-1.0.0 2026-12-13
+1.0.1	2026-12-20
+	- Added verified publication authors, ethics approvals, article reference, and Figshare source version 4 to dataset metadata; expanded README inventory and directory layout.
+
+1.0.0	2026-12-13
   - Initial BrainVision conversion of Figshare 10.6084/m9.figshare.35264317.v4. All original recordings included; preprocessed arrays and ancillary materials omitted.

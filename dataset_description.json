@@ -3,15 +3,31 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Authors": [],
+  "Authors": [
+    "Chuan Xue",
+    "Xiangrui Cai",
+    "Ziqi Guo",
+    "Haoran Xu",
+    "Jiale Xie",
+    "Rui Ji",
+    "Lei Cao",
+    "Jie Jia"
+  ],
+  "EthicsApprovals": [
+    "Ethics Committee of Huashan Hospital affiliated with Fudan University, protocol code 2025-103, approved 17 March 2025.",
+    "Ethics Committee of Shandong Provincial Third Hospital, protocol code KYLL-2024099, approved 12 September 2024.",
+    "Ethics Committee of Ninghai Second Hospital, protocol code SL2024-14, approved 14 July 2024."
+  ],
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.35264317.v4",
-      "URL": "https://doi.org/10.6084/m9.figshare.35264317.v4"
+      "URL": "https://doi.org/10.6084/m9.figshare.35264317.v4",
+      "Version": "4"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.35264317.v4"
+    "https://doi.org/10.6084/m9.figshare.35264317.v4",
+    "https://doi.org/10.3390/brainsci16101126"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
