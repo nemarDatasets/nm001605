@@ -49,4 +49,4 @@ The repository contains only the following top-level files and directories:
         └── sub-##_task-UD_eeg.eeg
 ```
 
-Here `##` is each actual zero-padded subject number from `01` through `89`; the layout contains no `derivatives/`, `sourcedata/`, or `code/` directory.
+Here `##` is each actual zero-padded subject number from `01` through `89`; the layout contains no `derivatives/`, `sourcedata/`, or analysis scripts directory.
