@@ -2,71 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
-  "description": "A BIDS-formatted EEG dataset of 89 participants (61 healthy controls and 28 with spinal cord injury) performing attempted natural urination and defecation (UD) and pelvic-floor contraction to suppress them (SUD). Each participant has two continuous 560-second recordings with 32 channels at 500 Hz, converted to BrainVision format. Each recording follows a 40-trial protocol of rest, task and relaxation phases. The dataset supports brain-computer interface neurorehabilitation research on bladder and bowel control.",
-  "methods_description": "32-channel scalp EEG was recorded at 500 Hz, with each recording lasting 560 seconds (280000 samples per channel). Each recording consisted of 40 consecutive 14-second trials: 5 s rest, 5 s task including the visual cue, and 4 s relaxation. Two tasks were performed per subject: attempted urination/defecation (UD) and pelvic-floor contraction to suppress them (SUD). Conversion to BrainVision applied no filtering, rereferencing, resampling or epoching.",
+  "description": "This dataset provides 178 continuous 32-channel scalp EEG recordings from 89 participants, comprising 61 healthy controls and 28 individuals with spinal cord injury. Each participant performed two tasks: attempted natural urination and defecation (UD), and pelvic-floor contraction to suppress urination and defecation (SUD). The recordings were converted from a Figshare release to BrainVision format in BIDS and are intended to support brain-computer interface neurorehabilitation research.",
+  "methods_description": "EEG was recorded continuously from 32 channels at 500 Hz for 560 seconds per recording. Each recording contains 40 consecutive 14-second trials, each with 5 s rest, 5 s task (including the visual cue) and 4 s relaxation. Conversion to BrainVision format added no filtering, rereferencing, resampling or epoching. Event timings are protocol-derived rather than measured hardware triggers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "spinal cord injury"
-    },
-    {
-      "term": "urination"
-    },
-    {
-      "term": "defecation"
-    },
-    {
-      "term": "motor attempt"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "neurorehabilitation"
-    }
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.35264317.v4",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001605",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001605",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.3390/brainsci16101126",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "5.94 GB (179 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
   "authors": {
     "Chuan Xue": {
       "orcid": "0009-0009-4332-9088",
@@ -105,5 +44,74 @@
     },
     "Jie Jia": {}
   },
-  "source_hash": "0a54f6ba111252588b1054eb68ffce7fc8d4b6eaac14a308d50ffbc41575c95e"
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Spinal Cord Injuries",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013119"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Urination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014554"
+    },
+    {
+      "term": "Defecation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003672"
+    },
+    {
+      "term": "motor attempt"
+    },
+    {
+      "term": "neurorehabilitation"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.35264317.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001605",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001605",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci16101126",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "5.94 GB (179 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "c193ba67da896fe571ee4aafe89d54b14fc316e74d88bc717b58db1337465d91"
 }
