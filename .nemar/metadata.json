@@ -1,6 +1,34 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
+  "description": "A BIDS-formatted EEG dataset of 89 participants (61 healthy controls and 28 with spinal cord injury) performing attempted natural urination and defecation (UD) and pelvic-floor contraction to suppress them (SUD). Each participant has two continuous 560-second recordings with 32 channels at 500 Hz, converted to BrainVision format. Each recording follows a 40-trial protocol of rest, task and relaxation phases. The dataset supports brain-computer interface neurorehabilitation research on bladder and bowel control.",
+  "methods_description": "32-channel scalp EEG was recorded at 500 Hz, with each recording lasting 560 seconds (280000 samples per channel). Each recording consisted of 40 consecutive 14-second trials: 5 s rest, 5 s task including the visual cue, and 4 s relaxation. Two tasks were performed per subject: attempted urination/defecation (UD) and pelvic-floor contraction to suppress them (SUD). Conversion to BrainVision applied no filtering, rereferencing, resampling or epoching.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "spinal cord injury"
+    },
+    {
+      "term": "urination"
+    },
+    {
+      "term": "defecation"
+    },
+    {
+      "term": "motor attempt"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "neurorehabilitation"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.35264317.v4",
@@ -16,16 +44,18 @@
       "identifier": "https://nemar.org/dataset/nm001605",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci16101126",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.94 GB (179 files)"
   ],
@@ -37,34 +67,43 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Continuous 32-channel scalp EEG recordings from 89 participants (61 healthy controls and 28 with spinal cord injury) performing motor attempts of urination and defecation. Each participant completed two tasks: attempted natural urination/defecation (UD) and pelvic-floor contraction to suppress urination/defecation (SUD). Each recording has 40 consecutive 14-second trials. The recordings were converted from the original MATLAB arrays to BrainVision format with no further processing.",
-  "methods_description": "EEG was recorded at 500 Hz from 32 channels, with 280000 samples per recording (560 s). Each recording contains 40 trials of 14 s: 5 s rest, 5 s motor attempt including the visual cue, and 4 s relaxation. Event timings are protocol-derived rather than measured from hardware triggers. Conversion to BrainVision applied no filtering, rereferencing, resampling or epoching.",
-  "keywords": [
-    {
-      "term": "EEG"
+  "authors": {
+    "Chuan Xue": {
+      "orcid": "0009-0009-4332-9088",
+      "affiliations": [
+        {
+          "name": "Department of Rehabilitation Medicine, Huashan Hospital, Fudan University, Shanghai 200040, China"
+        }
+      ]
     },
-    {
-      "term": "Spinal Cord Injuries",
-      "subject_scheme": "MeSH"
+    "Xiangrui Cai": {},
+    "Ziqi Guo": {
+      "orcid": "0000-0002-8103-6501",
+      "affiliations": [
+        {
+          "name": "Department of Rehabilitation Medicine, Huashan Hospital, Fudan University, Shanghai 200040, China"
+        }
+      ]
     },
-    {
-      "term": "Urination",
-      "subject_scheme": "MeSH"
+    "Haoran Xu": {
+      "orcid": "0000-0002-2647-7291",
+      "affiliations": [
+        {
+          "name": "Department of Rehabilitation Medicine, Huashan Hospital, Fudan University, Shanghai 200040, China"
+        }
+      ]
     },
-    {
-      "term": "Defecation",
-      "subject_scheme": "MeSH"
+    "Jiale Xie": {},
+    "Rui Ji": {},
+    "Lei Cao": {
+      "orcid": "0000-0002-8427-4548",
+      "affiliations": [
+        {
+          "name": "Department of Artificial Intelligence, Shanghai Maritime University, Shanghai 200120, China"
+        }
+      ]
     },
-    {
-      "term": "motor attempt"
-    },
-    {
-      "term": "pelvic floor"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    }
-  ],
-  "source_hash": "b794c3a9b082e2989c994772cdb8fccad65b164f13b558b0cdbbc15aea4f8392"
+    "Jie Jia": {}
+  },
+  "source_hash": "0a54f6ba111252588b1054eb68ffce7fc8d4b6eaac14a308d50ffbc41575c95e"
 }
