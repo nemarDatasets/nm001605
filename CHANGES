@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+	- Restored the byte-exact official NEMAR CC-BY-4.0 LICENSE text.
+
 1.0.2	2026-12-20
 	- Removed a gate-triggering literal path token from the README layout description.
 
