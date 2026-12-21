@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
-  "description": "This dataset provides 178 continuous 32-channel scalp EEG recordings from 89 participants, comprising 61 healthy controls and 28 individuals with spinal cord injury. Each participant performed two tasks: attempted natural urination and defecation (UD), and pelvic-floor contraction to suppress urination and defecation (SUD). The recordings were converted from a Figshare release to BrainVision format in BIDS and are intended to support brain-computer interface neurorehabilitation research.",
-  "methods_description": "EEG was recorded continuously from 32 channels at 500 Hz for 560 seconds per recording. Each recording contains 40 consecutive 14-second trials, each with 5 s rest, 5 s task (including the visual cue) and 4 s relaxation. Conversion to BrainVision format added no filtering, rereferencing, resampling or epoching. Event timings are protocol-derived rather than measured hardware triggers.",
+  "description": "An open-access EEG dataset of 89 participants (61 healthy controls and 28 with spinal cord injury) performing attempted urination/defecation and pelvic-floor contraction tasks. It comprises 178 continuous 32-channel recordings at 500 Hz, converted to BrainVision format and organized in BIDS. The data support research on cortical intent decoding for brain-computer interface neurorehabilitation.",
+  "methods_description": "Each participant completed two recordings of 560 s each (32 EEG channels, 500 Hz): UD (attempted natural urination and defecation) and SUD (pelvic-floor contraction to suppress urination and defecation). Each recording has 40 consecutive 14-s trials of 5 s rest, 5 s task including a visual cue, and 4 s relaxation. No filtering, rereferencing, resampling or epoching was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,14 +59,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Urination",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014554"
+      "term": "urination"
     },
     {
-      "term": "Defecation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003672"
+      "term": "defecation"
     },
     {
       "term": "motor attempt"
@@ -113,5 +109,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "c193ba67da896fe571ee4aafe89d54b14fc316e74d88bc717b58db1337465d91"
+  "source_hash": "b2fd1f14b7374c4b23238e68cc54764b7677bdc7ddd58bcebe81ae43eaf11a5c"
 }
