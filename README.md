@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001605-blue)](https://doi.org/10.82901/nemar.nm001605)
+
 # An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients
 
 This dataset contains 89 subjects and 178 continuous scalp EEG recordings converted from the pinned Figshare release (version 4) to BrainVision format. Each subject has one SUD recording and one UD recording; no BIDS session entities are present. The 178 recordings comprise exactly 178 `.vhdr`, 178 `.vmrk`, and 178 `.eeg` files.
