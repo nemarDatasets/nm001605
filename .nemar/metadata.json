@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An open-access EEG dataset of urination and defecation motor attempts in healthy adults and spinal cord injury patients",
-  "description": "An open-access EEG dataset of 89 participants (61 healthy controls and 28 with spinal cord injury) performing attempted urination/defecation and pelvic-floor contraction tasks. It comprises 178 continuous 32-channel recordings at 500 Hz, converted to BrainVision format and organized in BIDS. The data support research on cortical intent decoding for brain-computer interface neurorehabilitation.",
-  "methods_description": "Each participant completed two recordings of 560 s each (32 EEG channels, 500 Hz): UD (attempted natural urination and defecation) and SUD (pelvic-floor contraction to suppress urination and defecation). Each recording has 40 consecutive 14-s trials of 5 s rest, 5 s task including a visual cue, and 4 s relaxation. No filtering, rereferencing, resampling or epoching was applied during conversion.",
+  "description": "This dataset provides 178 continuous 32-channel scalp EEG recordings from 89 participants, comprising 61 healthy controls and 28 individuals with spinal cord injury. Each participant performed two tasks: attempted natural urination and defecation (UD), and pelvic-floor contraction to suppress urination and defecation (SUD). It supports research on cortical intent decoding and brain-computer interface neurorehabilitation for bladder and bowel control.",
+  "methods_description": "EEG was recorded continuously at 500 Hz from 32 channels for 560 seconds per recording. Each recording consisted of 40 consecutive 14-second trials (5 s rest, 5 s task including visual cue, 4 s relaxation). Data were converted from the source Figshare release to BrainVision format without filtering, rereferencing, resampling, or epoching. Event timings are protocol-derived rather than hardware triggers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,20 +49,16 @@
       "term": "EEG"
     },
     {
-      "term": "Spinal Cord Injuries",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013119"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "spinal cord injury"
     },
     {
       "term": "urination"
     },
     {
       "term": "defecation"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "motor attempt"
@@ -109,5 +105,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "b2fd1f14b7374c4b23238e68cc54764b7677bdc7ddd58bcebe81ae43eaf11a5c"
+  "source_hash": "ba4310717a7acdfadbc8a87626bb44419ea93490216aba6ee99f6954b8f8d222"
 }
