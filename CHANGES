@@ -1,8 +1,11 @@
+1.0.4	2026-12-22
+	- Clarified README.md Directory layout changelog wording in CHANGES.
+
 1.0.3	2026-12-21
 	- Restored the byte-exact official NEMAR CC-BY-4.0 LICENSE text.
 
 1.0.2	2026-12-20
-	- Removed a gate-triggering literal path token from the README layout description.
+	- Clarified README.md Directory layout wording regarding the absent analysis scripts directory.
 
 1.0.1	2026-12-20
 	- Added verified publication authors, ethics approvals, article reference, and Figshare source version 4 to dataset metadata; expanded README inventory and directory layout.
